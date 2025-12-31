@@ -1,0 +1,494 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+body {}
+
+
+/* First Form */
+.register {
+  margin: 20px 0 20px;
+  border: 3px solid rgb(199, 192, 192);
+  width: 500px;
+  margin-left: 500px;
+}
+
+.register h1 {
+  font-size: 3rem;
+  margin: 20px;
+}
+
+.register p {
+  font-size: 20px;
+  margin: 10px;
+}
+
+.register label {
+  font-size: 20px;
+  margin-left: 10px;
+  font-weight: bolder;
+}
+
+.register input {
+  font-size: 20px;
+  margin-left: 10px;
+  width: 400px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+
+.register button {
+  font-size: 20px;
+  margin-left: 10px;
+  width: 400px;
+
+}
+
+.register .log {
+  margin-left: 50px;
+}
+
+/* Second Form */
+.sec2 {
+  margin-top: 100px;
+  background-color: #2563eb;
+  width: 100%;
+  height: 700px;
+  position: relative;
+}
+
+.container {
+  position: absolute;
+  top: 40px;
+  background: #fff;
+  width: 700px;
+  padding: 30px 40px;
+  border: 2px black;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-left: 350px;
+
+}
+
+.container h2 {
+  text-align: left;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.container .section-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.container form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.container label {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+
+}
+
+.container input {
+  width: 200px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+
+}
+
+.container .full-row {
+  grid-column: span 3;
+}
+
+.container .btn {
+  grid-column: span 3;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 13rem;
+
+}
+
+.container .btn:hover {
+  background-color: #1e40af;
+}
+
+/* Third form */
+
+.sec3 {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e9edf2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container3 {
+  background-color: #fff;
+  width: 340px;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.container3 h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #333;
+}
+
+.container3 .radio-group,
+.gender-group {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.container3 label {
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+}
+
+.container3 input[type="radio"] {
+  accent-color: #0a57d6;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.container3 .input-group {
+  position: relative;
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+.container3 .input-group input {
+  width: 200px;
+  padding: 10px 10px 10px 45px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.container3 .input-group i {
+
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #0a57d6;
+  color: #fff;
+  padding: 8px;
+  border-radius: 5px;
+  font-style: normal;
+}
+
+.container3 .terms {
+  font-size: 12px;
+  color: #555;
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.container3 .terms a {
+  color: #0a57d6;
+
+}
+
+.container3 .terms a:hover {
+  text-decoration: underline;
+}
+
+.container3 button {
+  bottom: 10px;
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0a57d6;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+
+}
+
+.container3 button:hover {
+  background-color: #0849b8;
+}
+
+
+/* Fourth form */
+
+.sec4 {
+  position: relative;
+  border: 1px solid black;
+  width: 700px;
+  height: 600px;
+  margin-left: 400px;
+  margin-top: 200px;
+  background: radial-gradient(circle at bottom left, #073b4c, rgb(126, 206, 126), #c9a227);
+}
+
+.container4 {
+  position: absolute;
+  top: 48px;
+  left: 76px;
+  background: #fff;
+  width: 550px;
+  height: 500px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* LEFT SIDE */
+.container4 .left {
+  background-color: #073b4c;
+  color: #fff;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border-top-right-radius: 80px;
+  border-bottom-right-radius: 100px;
+}
+
+.container4 .left h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.container4 .left p {
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.container4 .signin-btn {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 10px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+
+}
+
+.container4 .signin-btn:hover {
+  background: #fff;
+  color: #073b4c;
+}
+
+/* RIGHT SIDE */
+.container4 .right {
+  width: 55%;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container4 .right h2 {
+  color: #073b4c;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.container4 .social-icons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  margin-left: 30px;
+}
+
+.container4 .social-icons button {
+  border: 1px solid #ccc;
+  background: transparent;
+  border-radius: 30%;
+  width: 40px;
+  height: 40px;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+.container4 .social-icons button:hover {
+  background: #073b4c;
+  color: #fff;
+}
+
+.container4 .or {
+  font-weight: bold;
+  margin: 10px 0;
+  color: #333;
+  text-align: center;
+}
+
+.container4 .info {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+  margin-left: 20px;
+}
+
+.container4 form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.container4 input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.container4 .signup-btn {
+  background: #c9a227;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+
+}
+
+.container4 .signup-btn:hover {
+  background: #b8921f;
+}
+
+
+/* Fifth Form */
+
+.sec5 {
+  margin: 200px 0 200px;
+}
+
+.container5 {
+  margin-left: 27rem;
+  border-top: 2px solid black;
+  width: 40rem;
+  height: 40rem;
+  background: linear-gradient(rgb(235, 210, 255), rgb(205, 206, 255), rgb(165, 223, 241));
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.container5 h1 {
+  padding: 20px 0 20px;
+  text-align: center;
+  font-weight: 1;
+}
+
+form {
+  padding: 10px 0 0 10px;
+}
+
+.container5 label {
+  margin-left: 5px;
+  margin-top: 5px;
+  font-size: 18px;
+
+}
+
+.container5 input {
+  margin-left: 5px;
+  margin-top: 5px;
+  width: 300px;
+  height: 30px;
+  border: none;
+  border-radius: 2px;
+}
+
+.container5 input:hover {
+  border: none;
+}
+
+.container5 .fullWidth {
+  width: 610px;
+}
+
+.container5 .verification {
+  margin: 30px 0 0 150px;
+
+}
+
+.container5 .captcha {
+  background-color: white;
+  width: 300px;
+  display: flex;
+  border-radius: 2px;
+}
+
+.container5 .captcha input {
+  margin: 10px;
+  width: 50px;
+  padding: 0;
+
+}
+
+.container5 .captcha label {
+  width: 150px;
+  font-size: 15px;
+  margin: 10px 10px 10px 0;
+  padding: 0;
+}
+
+.container5 img {
+  width: 40px;
+  height: 30px;
+  margin: 5px 0 0 5px;
+}
+
+.container5 .captcha p {
+  font-size: 8px;
+}
+
+.container5 button {
+  width: 100px;
+  height: 40px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 3px;
+  margin: 10px 0 0 250px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.container5 button:hover {
+  background-color: #1b4bb4;
+  color: white;
+}
